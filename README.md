@@ -1,6 +1,6 @@
 ### Hey, I'm Jamie 👋
 
-Senior iOS engineer based in Madrid. In my day job, I build native apps in Swift and SwiftUI. Lately I've been tinkering with AI agents and the evaluations that show whether they actually work.
+Senior iOS engineer based in Madrid. In my day job, I build native apps in Swift and SwiftUI within a broad full-stack environment. Lately I've been tinkering with AI agents and the evaluations that show whether they actually work.
 
 - 🔭 **Now:** [luz-castiza-agent](https://github.com/BalthazarJam/luz-castiza-agent), a bilingual
   customer-service agent for a fictional Spanish energy company, measured for reliability with pass^k.
