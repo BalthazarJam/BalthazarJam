@@ -1,4 +1,4 @@
-### Hey, I'm Jamie 👋
+### Hola, hello — I'm Jamie.
 
 Senior iOS engineer based in Madrid. In my day job, I build native apps in Swift and SwiftUI within a broad full-stack environment. Lately I've been building AI agents and the evaluations that show whether they actually work.
 
